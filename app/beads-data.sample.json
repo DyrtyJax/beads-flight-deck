@@ -1,0 +1,16 @@
+{
+  "project": {
+    "name": "Sample workspace",
+    "prefix": "sample-",
+    "source": "synthetic-sample",
+    "generatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  "issues": [
+    {"id":"sample-platform","title":"Platform foundations","description":"Create the shared platform primitives.","notes":"","acceptanceCriteria":"Core contracts are documented and tested.","status":"in_progress","priority":1,"type":"epic","labels":["area:platform","track:core"],"createdAt":"2025-10-01T00:00:00.000Z","updatedAt":"2026-01-01T00:00:00.000Z","closedAt":null,"dependencies":[]},
+    {"id":"sample-platform-api","title":"Stabilize the public API","description":"Define stable integration contracts.","notes":"","acceptanceCriteria":"Versioned API contract is available.","status":"in_progress","priority":1,"type":"feature","labels":[],"createdAt":"2025-10-02T00:00:00.000Z","updatedAt":"2026-01-01T00:00:00.000Z","closedAt":null,"dependencies":[{"from":"sample-platform","type":"parent-child"}]},
+    {"id":"sample-product","title":"Product workflows","description":"Build the primary user workflows.","notes":"","acceptanceCriteria":"A user can complete the core journey.","status":"open","priority":1,"type":"epic","labels":["area:product","track:core"],"createdAt":"2025-11-01T00:00:00.000Z","updatedAt":"2025-12-28T00:00:00.000Z","closedAt":null,"dependencies":[]},
+    {"id":"sample-product-flow","title":"Deliver the core journey","description":"","notes":"","acceptanceCriteria":"","status":"open","priority":1,"type":"feature","labels":[],"createdAt":"2025-11-02T00:00:00.000Z","updatedAt":"2025-12-28T00:00:00.000Z","closedAt":null,"dependencies":[{"from":"sample-product","type":"parent-child"},{"from":"sample-platform-api","type":"blocks"}]},
+    {"id":"sample-experience","title":"Developer experience","description":"Make setup and daily use effortless.","notes":"","acceptanceCriteria":"A new contributor can start in under ten minutes.","status":"deferred","priority":2,"type":"epic","labels":["area:experience","track:adoption","icebox"],"createdAt":"2025-12-01T00:00:00.000Z","updatedAt":"2025-12-15T00:00:00.000Z","closedAt":null,"dependencies":[]},
+    {"id":"sample-experience-docs","title":"Write the quick start","description":"Document installation and first use.","notes":"","acceptanceCriteria":"Quick start is validated by a new contributor.","status":"open","priority":2,"type":"task","labels":[],"createdAt":"2025-12-02T00:00:00.000Z","updatedAt":"2025-12-15T00:00:00.000Z","closedAt":null,"dependencies":[{"from":"sample-experience","type":"parent-child"}]}
+  ]
+}
