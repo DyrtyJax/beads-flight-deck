@@ -4,13 +4,14 @@ A read-only, spatial roadmap for projects tracked with [Beads](https://github.co
 
 The flight deck derives its epic map, child planets, dependencies, status, complexity, categories, tracks, and semantic gravity from a Beads workspace. It includes horizontal focal zoom, track focus, full-text bead inspection, and automatic local refresh when the tracker changes.
 
-Steering lenses turn the same constellation into different executive questions:
+Plain-language filters turn the same constellation into different steering questions:
 
-- **Portfolio** shows the full product landscape.
-- **Flow** surfaces active and blocked delivery chains.
-- **Control** surfaces blockers and explicit human/owner decisions.
-- **Change** shows programs touched during the latest seven-day snapshot window.
-- **Evidence** surfaces active work missing a description or acceptance criteria. It measures specification readiness, not runtime or PR proof.
+- **Ready** surfaces programs with active or unblocked open work.
+- **Decision Needed** surfaces explicit decision beads and owner/human decision markers.
+- **Blocked** surfaces programs waiting on unresolved blocking dependencies.
+- **Incomplete** surfaces active work missing a description or acceptance criteria. It measures specification readiness, not runtime or PR proof.
+
+Hover a filter for its definition. Select it again to return to the full portfolio.
 
 Root epics roll up active, blocked, and decision counts from their descendants. Nonmatching programs remain faintly visible for context, and a ranked steering queue explains why each highlighted program needs attention.
 

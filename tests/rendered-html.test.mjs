@@ -22,7 +22,8 @@ test("server-renders the Beads roadmap shell", async () => {
   assert.match(html, /PRODUCT/);
   assert.match(html, /EXPERIENCE/);
   assert.match(html, /Sample workspace/);
-  assert.match(html, /Steering lenses/);
-  assert.match(html, /portfolio/i);
-  assert.match(html, /evidence/i);
+  assert.match(html, /Roadmap filters/);
+  assert.match(html, /Decision Needed/i);
+  assert.match(html, /Incomplete/i);
+  assert.match(html, /Epics with open work waiting on an unresolved blocking dependency/i);
 });
